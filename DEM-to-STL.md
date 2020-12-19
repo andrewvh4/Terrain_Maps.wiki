@@ -36,3 +36,5 @@ Convert DEM to STL using Blender. This was the only process I have found which w
 ![](https://github.com/andrewvh4/Terrain_Maps/blob/master/Wiki%20Images/Finished.PNG)
 
 11. Export this body by going to File -> Export -> Stl
+
+If your geotiff contains null data , the georaster import from step 4 will create points which are -inf below the model. This will prevent you from properly extruding in step 6. In this case, press "**Tab**", move the camera along the z-axis, and click and drag to select all points. You may have to zoom in to select the points. Then extrude as normal ("**e**", "**z**", move and click, **tab**). You also will not be able to perform the boolean as in steps 7-9. Instead, follow the same process but instead create a negative mold from the top of the extrude, then create a positive mold on that. 
